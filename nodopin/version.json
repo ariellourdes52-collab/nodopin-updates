@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "1.5.8",
-  "downloadUrl": "https://github.com/ariellourdes52-collab/nodopin-updates/releases/download/v1.5.8/nodopin.apk",
-  "sha256": "ce3be50f7dd71024cfb2b420e170a669e6a2e16c15b20d42324418309634e586",
-  "changelog": "NodoPin v1.5.8 (76): inicio Normal/Tor más claro con identidad única, mismo PIN y conversaciones compatibles; controles independientes de servicios de Google y protección de capturas; mejoras de continuidad de Tor integrado y compatibilidad con Android; mantenimiento de SMS SOS y del actualizador propio de la edición GitHub. APK universal optimizado con firma conservada y componentes ARM64, ARM32, x86 y x86_64; la biblioteca Tor no está presente para x86 de 32 bits. Se conservan E2EE, chats privados y grupos, multimedia y notas de voz, QR/NFC, BLE/Wi-Fi Direct, SOS/Radar/Agenda, copias locales y Google compatibles, donaciones opcionales y compatibilidad de copias cifradas NPBK2 v02 con derivación PBKDF2 de 600.000 iteraciones. Las copias NPBK2 v01 antiguas no se restauran. V4 multidispositivo no está activado."
+  "versionCode": 84,
+  "versionName": "1.6.4",
+  "downloadUrl": "https://github.com/ariellourdes52-collab/nodopin-updates/releases/download/v1.6.4/nodopin.apk",
+  "sha256": "8578e32f899a8039a03da888c3d6430f17acb28ab41093299ef4d4ee1c71eb06",
+  "changelog": "NodoPin v1.6.4 (84): actualización de Tor integrado, flujos de recuperación de identidad y copias cifradas, controles de mensajes pendientes y sesiones seguras, y declaraciones Android App Links para enlaces de contacto. Se mantienen la identidad única, los modos Normal/Tor, controles independientes de Google, E2EE y funciones compatibles de la edición GitHub. Android 8.0 o superior; Tor disponible en ARM64, ARM32 y x86_64, no en x86 de 32 bits. Conserva una copia cifrada válida y sus credenciales antes de actualizar."
 }
