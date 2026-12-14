@@ -1,0 +1,30 @@
+name: NodoPin — preparar borrador v1.6.4 (84)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/prepare-nodopin-v1.6.4-draft.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nodopin-v1.6.4-draft
+  cancel-in-progress: false
+jobs:
+  prepare-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crear solo el borrador
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.6.4 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release view v1.6.4 --repo "$GITHUB_REPOSITORY" --json isDraft,tagName,name
+            exit 0
+          fi
+          gh release create v1.6.4 --repo "$GITHUB_REPOSITORY" --target main --draft --title "🔐 NodoPin v1.6.4 (84) — Tor actualizado, recuperación y App Links" --notes-file releases/v1.6.4.md
+          gh release view v1.6.4 --repo "$GITHUB_REPOSITORY" --json isDraft,tagName,name
